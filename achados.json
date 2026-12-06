@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-06T18:48:43-03:00",
-  "total": 5,
+  "atualizado_em": "2026-12-06T19:07:17-03:00",
+  "total": 6,
   "achados": [
+    {
+      "numero": "0010",
+      "nome": "Kit 3 velas de LED decorativas",
+      "link": "https://s.shopee.com.br/9pgRcsusO7",
+      "loja": "Shopee",
+      "imagem": "img/0010.webp",
+      "v": "53f6b9ed",
+      "postado_em": "2026-12-06T19:07:16-03:00"
+    },
     {
       "numero": "0004",
       "nome": "Capa de cadeira natalina",
