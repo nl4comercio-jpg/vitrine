@@ -1,0 +1,52 @@
+{
+  "versao": 1,
+  "atualizado_em": "2026-12-06T18:48:43-03:00",
+  "total": 5,
+  "achados": [
+    {
+      "numero": "0004",
+      "nome": "Capa de cadeira natalina",
+      "link": "https://s.shopee.com.br/5LDwoYvCnY",
+      "loja": "Shopee",
+      "imagem": "img/0004.webp",
+      "v": "1c5bf5a3",
+      "postado_em": "2026-12-06T15:07:05-03:00"
+    },
+    {
+      "numero": "0002",
+      "nome": "Cacheador Philco rotação automática",
+      "link": "https://s.shopee.com.br/2BGhN5qUX8",
+      "loja": "Shopee",
+      "imagem": "img/0002.webp",
+      "v": "8def9328",
+      "postado_em": "2026-12-05T19:38:20-03:00"
+    },
+    {
+      "numero": "0003",
+      "nome": "Echo Dot 5ª geração",
+      "link": "https://s.shopee.com.br/1W1GagQRv8",
+      "loja": "Shopee",
+      "imagem": "img/0003.webp",
+      "v": "78cd582c",
+      "postado_em": "2026-12-05T19:05:08-03:00"
+    },
+    {
+      "numero": "0005",
+      "nome": "Ralador giratório 3 em 1",
+      "link": "https://s.shopee.com.br/70MD4FMhU6",
+      "loja": "Shopee",
+      "imagem": "img/0005.webp",
+      "v": "6465f6d0",
+      "postado_em": "2026-12-04T19:14:32-03:00"
+    },
+    {
+      "numero": "0001",
+      "nome": "Papai Noel musical sobe e desce",
+      "link": "https://s.shopee.com.br/2gCxxuHsmz",
+      "loja": "Shopee",
+      "imagem": "img/0001.webp",
+      "v": "22ff74d5",
+      "postado_em": "2026-12-04T15:04:52-03:00"
+    }
+  ]
+}
