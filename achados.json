@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-06T19:44:35-03:00",
-  "total": 6,
+  "atualizado_em": "2026-12-07T15:04:39-03:00",
+  "total": 7,
   "achados": [
+    {
+      "numero": "0007",
+      "nome": "Almofada encosto gamer com braços",
+      "link": "https://s.shopee.com.br/qldcYmFMI",
+      "loja": "Shopee",
+      "imagem": "img/0007.webp",
+      "v": "5c9b2a17",
+      "postado_em": "2026-12-07T15:04:37-03:00"
+    },
     {
       "numero": "0006",
       "nome": "Kit 3 velas de LED decorativas",
