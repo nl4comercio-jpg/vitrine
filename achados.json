@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-07T18:02:37-03:00",
-  "total": 8,
+  "atualizado_em": "2026-12-07T19:02:54-03:00",
+  "total": 9,
   "achados": [
+    {
+      "numero": "0009",
+      "nome": "Dispensador automático de sabão em espuma",
+      "link": "https://s.shopee.com.br/4qHnHTw81t",
+      "loja": "Shopee",
+      "imagem": "img/0009.webp",
+      "v": "a4f81d18",
+      "postado_em": "2026-12-07T19:02:52-03:00"
+    },
     {
       "numero": "0008",
       "nome": "Mini seladora smart portátil",
