@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-07T15:04:39-03:00",
-  "total": 7,
+  "atualizado_em": "2026-12-07T18:02:37-03:00",
+  "total": 8,
   "achados": [
+    {
+      "numero": "0008",
+      "nome": "Mini seladora smart portátil",
+      "link": "https://s.shopee.com.br/6VQ1Eh0Yh2",
+      "loja": "Shopee",
+      "imagem": "img/0008.webp",
+      "v": "218ed964",
+      "postado_em": "2026-12-07T18:02:36-03:00"
+    },
     {
       "numero": "0007",
       "nome": "Almofada encosto gamer com braços",
