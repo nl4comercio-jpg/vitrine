@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T18:03:44-03:00",
-  "total": 11,
+  "atualizado_em": "2026-12-08T19:05:17-03:00",
+  "total": 12,
   "achados": [
+    {
+      "numero": "0012",
+      "nome": "Petisqueira 6 divisórias com tampa",
+      "link": "https://s.shopee.com.br/3VmPfdnTjW",
+      "loja": "Shopee",
+      "imagem": "img/0012.webp",
+      "v": "1dafa448",
+      "postado_em": "2026-12-08T19:05:15-03:00"
+    },
     {
       "numero": "0011",
       "nome": "Almofada personalizada bordada casal",
