@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-07T19:02:54-03:00",
-  "total": 9,
+  "atualizado_em": "2026-12-08T15:02:34-03:00",
+  "total": 10,
   "achados": [
+    {
+      "numero": "0010",
+      "nome": "Bota texana feminina bordada",
+      "link": "https://s.shopee.com.br/5qAHGXTxCc",
+      "loja": "Shopee",
+      "imagem": "img/0010.webp",
+      "v": "290c2835",
+      "postado_em": "2026-12-08T15:02:33-03:00"
+    },
     {
       "numero": "0009",
       "nome": "Dispensador automático de sabão em espuma",
