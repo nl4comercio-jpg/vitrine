@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T15:51:10-03:00",
-  "total": 13,
+  "atualizado_em": "2026-12-09T18:05:08-03:00",
+  "total": 14,
   "achados": [
+    {
+      "numero": "0014",
+      "nome": "Mesa dobrável de parede",
+      "link": "https://s.shopee.com.br/6q2urbh9sP",
+      "loja": "Shopee",
+      "imagem": "img/0014.webp",
+      "v": "568f7ab6",
+      "postado_em": "2026-12-09T18:05:06-03:00"
+    },
     {
       "numero": "0013",
       "nome": "Pisca pisca LED RGB com app 20m",
