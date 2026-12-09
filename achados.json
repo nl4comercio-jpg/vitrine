@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-08T19:05:17-03:00",
-  "total": 12,
+  "atualizado_em": "2026-12-09T15:51:10-03:00",
+  "total": 13,
   "achados": [
+    {
+      "numero": "0013",
+      "nome": "Pisca pisca LED RGB com app 20m",
+      "link": "https://s.shopee.com.br/BW0v9Xidv",
+      "loja": "Shopee",
+      "imagem": "img/0013.webp",
+      "v": "90fb8b60",
+      "postado_em": "2026-12-09T15:51:08-03:00"
+    },
     {
       "numero": "0012",
       "nome": "Petisqueira 6 divisórias com tampa",
