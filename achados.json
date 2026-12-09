@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T18:05:08-03:00",
-  "total": 14,
+  "atualizado_em": "2026-12-09T19:05:06-03:00",
+  "total": 15,
   "achados": [
+    {
+      "numero": "0015",
+      "nome": "Tapete de pedra diatomita",
+      "link": "https://s.shopee.com.br/6L6eGUnuO6",
+      "loja": "Shopee",
+      "imagem": "img/0015.webp",
+      "v": "ba6ecddf",
+      "postado_em": "2026-12-09T19:05:00-03:00"
+    },
     {
       "numero": "0014",
       "nome": "Mesa dobrável de parede",
