@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T11:40:09-03:00",
-  "total": 16,
+  "atualizado_em": "2026-12-10T15:18:11-03:00",
+  "total": 17,
   "achados": [
+    {
+      "numero": "0017",
+      "nome": "Reservatório dispenser de geladeira 5,85 L plasútil",
+      "link": "https://s.shopee.com.br/9V3gfpBJA8",
+      "loja": "Shopee",
+      "imagem": "img/0017.webp",
+      "v": "7216ec72",
+      "postado_em": "2026-12-10T15:18:08-03:00"
+    },
     {
       "numero": "0016",
       "nome": "Fritadeira oven Fryer Oster 12L 3 em 1",
