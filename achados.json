@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T18:03:59-03:00",
-  "total": 18,
+  "atualizado_em": "2026-12-10T19:04:28-03:00",
+  "total": 19,
   "achados": [
+    {
+      "numero": "0019",
+      "nome": "Robô limpa vidros WAP W500",
+      "link": "https://s.shopee.com.br/9V3cqNIbTi",
+      "loja": "Shopee",
+      "imagem": "img/0019.webp",
+      "v": "025cbe28",
+      "postado_em": "2026-12-10T19:04:26-03:00"
+    },
     {
       "numero": "0018",
       "nome": "Base com rodinhas para máquina de lavar",
