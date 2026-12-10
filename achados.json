@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-10T15:18:11-03:00",
-  "total": 17,
+  "atualizado_em": "2026-12-10T18:03:59-03:00",
+  "total": 18,
   "achados": [
+    {
+      "numero": "0018",
+      "nome": "Base com rodinhas para máquina de lavar",
+      "link": "https://s.shopee.com.br/2BH5w0LeZI",
+      "loja": "Shopee",
+      "imagem": "img/0018.webp",
+      "v": "30d9d295",
+      "postado_em": "2026-12-10T18:03:58-03:00"
+    },
     {
       "numero": "0017",
       "nome": "Reservatório dispenser de geladeira 5,85 L plasútil",
