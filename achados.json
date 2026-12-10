@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-09T19:05:06-03:00",
-  "total": 15,
+  "atualizado_em": "2026-12-10T11:40:09-03:00",
+  "total": 16,
   "achados": [
+    {
+      "numero": "0016",
+      "nome": "Fritadeira oven Fryer Oster 12L 3 em 1",
+      "link": "https://www.amazon.com.br/dp/B0B728SL12?tag=clubedosachados00-20",
+      "loja": "Amazon",
+      "imagem": "img/0016.webp",
+      "v": "27a42ed4",
+      "postado_em": "2026-12-10T11:40:01-03:00"
+    },
     {
       "numero": "0015",
       "nome": "Tapete de pedra diatomita",
