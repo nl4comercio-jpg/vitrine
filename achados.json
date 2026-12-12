@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-11T15:14:51-03:00",
-  "total": 21,
+  "atualizado_em": "2026-12-12T19:06:01-03:00",
+  "total": 22,
   "achados": [
+    {
+      "numero": "0022",
+      "nome": "Tomada com cabo retratil",
+      "link": "https://s.shopee.com.br/50bLQWeVZH",
+      "loja": "Shopee",
+      "imagem": "img/0022.webp",
+      "v": "37fefba6",
+      "postado_em": "2026-12-12T19:06:00-03:00"
+    },
     {
       "numero": "0021",
       "nome": "Churrasqueira suspensa de parede",
