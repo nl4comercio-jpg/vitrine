@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-12T19:06:01-03:00",
-  "total": 22,
+  "atualizado_em": "2026-12-13T15:12:56-03:00",
+  "total": 23,
   "achados": [
+    {
+      "numero": "0023",
+      "nome": "Número de casa solar LED",
+      "link": "https://s.shopee.com.br/3g5zQwoLVP",
+      "loja": "Shopee",
+      "imagem": "img/0023.webp",
+      "v": "f78e768f",
+      "postado_em": "2026-12-13T15:12:55-03:00"
+    },
     {
       "numero": "0022",
       "nome": "Tomada com cabo retratil",
