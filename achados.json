@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-13T18:07:18-03:00",
-  "total": 24,
+  "atualizado_em": "2026-12-13T19:30:42-03:00",
+  "total": 25,
   "achados": [
+    {
+      "numero": "0025",
+      "nome": "Projetor astronauta galaxia",
+      "link": "https://s.shopee.com.br/6fjaBpIDCw",
+      "loja": "Shopee",
+      "imagem": "img/0025.webp",
+      "v": "c1bce73f",
+      "postado_em": "2026-12-13T19:30:41-03:00"
+    },
     {
       "numero": "0024",
       "nome": "Panificadora Britânia digital BPNE01",
