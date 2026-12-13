@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-13T15:12:56-03:00",
-  "total": 23,
+  "atualizado_em": "2026-12-13T18:07:18-03:00",
+  "total": 24,
   "achados": [
+    {
+      "numero": "0024",
+      "nome": "Panificadora Britânia digital BPNE01",
+      "link": "https://s.shopee.com.br/2qWrb9TbdF",
+      "loja": "Shopee",
+      "imagem": "img/0024.webp",
+      "v": "b4ca41cb",
+      "postado_em": "2026-12-13T18:07:16-03:00"
+    },
     {
       "numero": "0023",
       "nome": "Número de casa solar LED",
