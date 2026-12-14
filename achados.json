@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-14T15:09:02-03:00",
-  "total": 27,
+  "atualizado_em": "2026-12-14T19:09:04-03:00",
+  "total": 28,
   "achados": [
+    {
+      "numero": "0028",
+      "nome": "Bocal sensor de presença E27",
+      "link": "https://s.shopee.com.br/3VmYf0B2bl",
+      "loja": "Shopee",
+      "imagem": "img/0028.webp",
+      "v": "0e2255ad",
+      "postado_em": "2026-12-14T19:09:02-03:00"
+    },
     {
       "numero": "0027",
       "nome": "Luva removedora de pelos pet",
