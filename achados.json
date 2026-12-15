@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-15T15:19:20-03:00",
-  "total": 30,
+  "atualizado_em": "2026-12-15T19:13:55-03:00",
+  "total": 31,
   "achados": [
+    {
+      "numero": "0031",
+      "nome": "Agente impermeabilizante transparente",
+      "link": "https://s.shopee.com.br/LpZ5eJPR3",
+      "loja": "Shopee",
+      "imagem": "img/0031.webp",
+      "v": "2ab5c02b",
+      "postado_em": "2026-12-15T19:13:51-03:00"
+    },
     {
       "numero": "0030",
       "nome": "Balde e cesto dobráveis retráteis de silicone",
