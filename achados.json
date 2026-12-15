@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-14T19:09:04-03:00",
-  "total": 28,
+  "atualizado_em": "2026-12-15T11:22:58-03:00",
+  "total": 29,
   "achados": [
+    {
+      "numero": "0029",
+      "nome": "Tesoura com guia laser",
+      "link": "https://s.shopee.com.br/4fyW4FMeBg",
+      "loja": "Shopee",
+      "imagem": "img/0029.webp",
+      "v": "a9a2af13",
+      "postado_em": "2026-12-15T11:22:56-03:00"
+    },
     {
       "numero": "0028",
       "nome": "Bocal sensor de presença E27",
