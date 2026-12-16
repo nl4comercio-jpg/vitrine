@@ -1,8 +1,44 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-15T19:13:55-03:00",
-  "total": 31,
+  "atualizado_em": "2026-12-16T15:12:50-03:00",
+  "total": 35,
   "achados": [
+    {
+      "numero": "0043",
+      "nome": "Panela de pressão 4,5L antiaderente com visor de vidro na tampa MTA",
+      "link": "https://s.shopee.com.br/9fND95Aw8u",
+      "loja": "Shopee",
+      "imagem": "img/0043.webp",
+      "v": "4f05a897",
+      "postado_em": "2026-12-16T15:12:46-03:00"
+    },
+    {
+      "numero": "0042",
+      "nome": "Panos escama de peixe 60x40cm kit 2un",
+      "link": "https://s.shopee.com.br/5LEDW84tR5",
+      "loja": "Shopee",
+      "imagem": "img/0042.webp",
+      "v": "0beaf29d",
+      "postado_em": "2026-12-16T15:12:46-03:00"
+    },
+    {
+      "numero": "0039",
+      "nome": "Tabua de descongelamento LUMAI dupla face",
+      "link": "https://s.shopee.com.br/4fyWdLAso6",
+      "loja": "Shopee",
+      "imagem": "img/0039.webp",
+      "v": "56ecd993",
+      "postado_em": "2026-12-16T15:12:46-03:00"
+    },
+    {
+      "numero": "0034",
+      "nome": "Escova eletrica giratoria 9 em 1",
+      "link": "https://s.shopee.com.br/5fr3DnWY02",
+      "loja": "Shopee",
+      "imagem": "img/0034.webp",
+      "v": "3dce1cd9",
+      "postado_em": "2026-12-16T15:12:46-03:00"
+    },
     {
       "numero": "0031",
       "nome": "Agente impermeabilizante transparente",
