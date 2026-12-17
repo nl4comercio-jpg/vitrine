@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-16T15:12:50-03:00",
-  "total": 35,
+  "atualizado_em": "2026-12-17T15:06:59-03:00",
+  "total": 36,
   "achados": [
+    {
+      "numero": "0033",
+      "nome": "Piscina redonda 3400 litros splash fun mor",
+      "link": "https://s.shopee.com.br/1Li6J0ClAv",
+      "loja": "Shopee",
+      "imagem": "img/0033.webp",
+      "v": "fb17783f",
+      "postado_em": "2026-12-17T15:06:58-03:00"
+    },
     {
       "numero": "0043",
       "nome": "Panela de pressão 4,5L antiaderente com visor de vidro na tampa MTA",
