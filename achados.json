@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-17T15:06:59-03:00",
-  "total": 36,
+  "atualizado_em": "2026-12-18T15:15:35-03:00",
+  "total": 37,
   "achados": [
+    {
+      "numero": "0035",
+      "nome": "Arvore de Natal pinheiro canadense",
+      "link": "https://s.shopee.com.br/A006BgGKeQ",
+      "loja": "Shopee",
+      "imagem": "img/0035.webp",
+      "v": "965fa11b",
+      "postado_em": "2026-12-18T15:15:33-03:00"
+    },
     {
       "numero": "0033",
       "nome": "Piscina redonda 3400 litros splash fun mor",
