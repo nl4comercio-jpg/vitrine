@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-19T15:06:33-03:00",
-  "total": 38,
+  "atualizado_em": "2026-12-20T15:13:03-03:00",
+  "total": 39,
   "achados": [
+    {
+      "numero": "0037",
+      "nome": "Papete plataforma brilhante",
+      "link": "https://s.shopee.com.br/5LEGd5UAca",
+      "loja": "Shopee",
+      "imagem": "img/0037.webp",
+      "v": "d0b2ec66",
+      "postado_em": "2026-12-20T15:13:02-03:00"
+    },
     {
       "numero": "0036",
       "nome": "Comfort Boom perfume para roupas",
