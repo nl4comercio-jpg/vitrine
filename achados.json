@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-20T15:13:03-03:00",
-  "total": 39,
+  "atualizado_em": "2026-12-21T15:05:42-03:00",
+  "total": 40,
   "achados": [
+    {
+      "numero": "0038",
+      "nome": "Philips oneBlade QP2724",
+      "link": "https://meli.la/2bks79n",
+      "loja": "Mercado Livre",
+      "imagem": "img/0038.webp",
+      "v": "a6113a79",
+      "postado_em": "2026-12-21T15:05:40-03:00"
+    },
     {
       "numero": "0037",
       "nome": "Papete plataforma brilhante",
