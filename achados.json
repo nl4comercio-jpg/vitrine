@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-21T15:05:42-03:00",
-  "total": 40,
+  "atualizado_em": "2026-12-22T15:10:27-03:00",
+  "total": 41,
   "achados": [
+    {
+      "numero": "0040",
+      "nome": "Travesseiro borboleta cervical",
+      "link": "https://s.shopee.com.br/1gKuNyW4pb",
+      "loja": "Shopee",
+      "imagem": "img/0040.webp",
+      "v": "354009be",
+      "postado_em": "2026-12-22T15:10:24-03:00"
+    },
     {
       "numero": "0038",
       "nome": "Philips oneBlade QP2724",
