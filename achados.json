@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-23T15:08:08-03:00",
-  "total": 42,
+  "atualizado_em": "2026-12-24T15:07:30-03:00",
+  "total": 43,
   "achados": [
+    {
+      "numero": "0044",
+      "nome": "Escova sanitaria descartavel",
+      "link": "https://s.shopee.com.br/1LiB2hmwYo",
+      "loja": "Shopee",
+      "imagem": "img/0044.webp",
+      "v": "337624d3",
+      "postado_em": "2026-12-24T15:07:28-03:00"
+    },
     {
       "numero": "0041",
       "nome": "Porta jóias caixa organizadora em couro duas camadas",
