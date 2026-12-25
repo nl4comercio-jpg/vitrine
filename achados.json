@@ -1,8 +1,17 @@
 {
   "versao": 1,
-  "atualizado_em": "2026-12-24T15:07:30-03:00",
-  "total": 43,
+  "atualizado_em": "2026-12-25T15:26:31-03:00",
+  "total": 44,
   "achados": [
+    {
+      "numero": "0045",
+      "nome": "Soprador de folhas turbo RAIJIN",
+      "link": "https://s.shopee.com.br/1W1eQMkQG5",
+      "loja": "Shopee",
+      "imagem": "img/0045.webp",
+      "v": "bf45fe71",
+      "postado_em": "2026-12-25T15:07:58-03:00"
+    },
     {
       "numero": "0044",
       "nome": "Escova sanitaria descartavel",
